@@ -1,0 +1,83 @@
+*{
+    font-family: "Amarante", serif;
+    margin: 0px;
+    padding: 0px;
+}
+#main{
+    background-image: url('./images/sea-7233667.jpg');
+    width: 100%;
+    height:100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+#logo{
+    height:100px;
+    width: 100px;
+}
+
+#welcome{
+    color: rgb(31, 68, 88);
+    padding-top: 15%;
+    padding-left: 10%;
+}
+#welcome h1{
+    font-size: 40px;
+
+}
+.welbtn:hover{
+    background-color: orange;
+    color: white;
+}
+
+.headings{
+    color:rgb(31, 68, 88); 
+}
+#bookform{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#formid{
+    display: flex;
+    flex-direction: column;
+    background-color: rgba(235, 234, 234, 0.901);
+}
+
+#formid{
+    color:rgb(31, 68, 88); ; ;
+}
+
+#bookbtn{
+    color: rgb(31, 68, 88);
+    border-color: rgb(31, 68, 88); ;;
+}
+
+#formid button{
+    border-color: rgb(31, 68, 88);
+}
+#formid button:hover{
+    background-color: rgb(31, 68, 88);
+    color: white;
+}
+#about img{
+    width: 100%;
+    border-radius: 10px;
+}
+#about p{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+footer{
+    background-color: rgb(31, 68, 88) ;
+}
+#icons i{
+    color: white;
+}
+
+#icons i:hover{
+    color: rgb(221, 212, 212);
+}
